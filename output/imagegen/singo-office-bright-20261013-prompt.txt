@@ -1,0 +1,17 @@
+Built-in image_gen edit. Original source: public/images/singo-office.jpg
+
+Use case: precise-object-edit.
+Asset type: Photorealistic office interior photograph for a company website, landscape 16:9, full-bleed photo only.
+
+Input image: the original real office photograph is the edit target. Improve this SAME recognizable office, do not redesign it into a different luxury office.
+
+Primary request: Make the office brighter, more spacious and dignified in appearance, and considerably tidier, while preserving convincing real photographic texture. Remove ALL people completely, including partially hidden heads, bodies, hands and any reflections. Leave empty office chairs naturally tucked neatly into their existing workstations. Remove personal bags, loose plastic bags, takeaway cups, scattered papers, obvious trash and dangling cables. Keep functional monitors, keyboards, an orderly small number of office supplies, existing cabinets and a few existing small plants. Organize desks and chairs consistently, not artificially empty.
+
+Composition: use a slightly wider, gently pulled-back architectural-photography viewpoint to show more of the left culture wall, with natural straight verticals and believable perspective. Extend the image to reveal the currently cropped beginning of the wall lettering, preserving the actual workspace and arrangement of the rows of black-framed frosted-glass cubicles, white desk surfaces, large rear windows with their existing mullions and security bars, neutral curtains, ceiling beams and tall rear air conditioner. The whole culture-wall headline must fit comfortably within the frame, unobstructed by furniture and with safe margins on the left and top. Do not enlarge the room implausibly or add extravagant furniture.
+
+Exact large wall text (verbatim): “全力以赴，未来可期”.
+All eight Chinese characters 全 力 以 赴 未 来 可 期 must be correct and fully visible. Use the original red-and-black Chinese brush-calligraphy wall-decoration style, with a modest comma between the phrases, and retain the existing bird/star decorative motif. The lettering must appear physically installed on the real wall with correct perspective, not a digitally overlaid caption. Secondary small wall lettering may stay in the existing style but must not compete with this headline or introduce new slogans.
+
+Lighting: bright soft daylight through the real rear windows, balanced exposure, gentle fill light lifting dark cubicles, clean warm-neutral whites. Keep real shadow gradients, slightly imperfect real surfaces, realistic glass reflections, window detail and subtle photographic grain. Fresh, airy and professionally photographed, not overexposed, not HDR or glossy CGI.
+
+Constraints: no people anywhere, no silhouettes in windows, no website interface, no page margins, no caption, no watermark, no warped furniture, no invented view outside, no fisheye, no 3D render look. Preserve the identity of this actual modest working office and its established black/white/red details. Only make the requested lighting, tidiness, people removal and framing/text-visibility improvements.

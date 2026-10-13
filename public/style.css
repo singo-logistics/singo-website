@@ -11,3 +11,5 @@
 
 /* Shared photo background for the six main inner-page title sections. */
 .page-hero.page-hero-image{background-image:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('/images/inner-hero.png');background-size:cover;background-position:center;background-repeat:no-repeat}
+
+.trusted-connections .section-head{margin-bottom:0}
